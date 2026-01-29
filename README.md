@@ -79,7 +79,7 @@ else:
 
 This is a significant issue for academic integrity, as these hallucinated citations can propagate through the literature.
 
-## Related Work
+## Original Work
 
 - [GPTZero NeurIPS Report](https://gptzero.me/news/neurips/) - Original investigation
 
